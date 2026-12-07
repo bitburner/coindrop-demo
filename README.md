@@ -7,7 +7,7 @@ distance-field scenes, one post-processing shader and Web Audio, all in a single
 
 ## Watch it
 
-- **Online:** enable GitHub Pages for this repo (Settings → Pages → Deploy from branch `main`, folder `/`), then open `coindrop.html` on the Pages URL.
+- **Online:** **https://bitburner.github.io/coindrop-demo/**
 - **Locally:** double-click `play.bat` on Windows, or run `python -m http.server` in this folder and open `http://localhost:8000/coindrop.html`.
   Browsers block reading the WAV from `file://`. If you open the HTML directly, drag `CoinDrop.wav` onto the page.
 
